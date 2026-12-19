@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Workflows](https://cloudflare.com)**  
-
-  Durable execution engine built natively on Cloudflare Workers enabling multi-step, fault-tolerant serverless workflows that automatically retry steps, persist state, and sleep for days at the global edge.
-
-
-
-- **[Temporal Cloud](https://temporal.io)**  
-
-  Managed enterprise durable execution platform providing fault-tolerant workflow orchestration, multi-region high availability, cryptographic payload encryption, and SDKs in Go, TypeScript, Python, Java, .NET, and PHP.
-
-
-
-- **[Inngest](https://inngest.com)**  
-
-  Event-driven durable workflow and background job platform allowing developers to write reliable multi-step functions, fan-out pipelines, and concurrency controls directly inside existing serverless endpoints.
-
-
-
-- **[Trigger.dev](https://trigger.dev)**  
-
-  Developer-first open-source and managed cloud platform for building long-running background jobs, AI agent workflows, and scheduled tasks with zero timeout limits and real-time run tracing.
-
-
-
-- **[Restate Cloud](https://restate.dev)**  
-
-  Managed distributed durable execution platform combining stateful actors (Virtual Objects), RPC workflows, and saga compensation for low-latency serverless and microservice architectures.
-
-
-
-- **[Hatchet Cloud](https://hatchet.run)**  
-
-  Distributed, fault-tolerant task queue and durable workflow engine engineered for high-throughput AI workloads, DAG orchestration, rate limiting, and fairness queues.
-
-
-
-- **[AWS Step Functions](https://amazon.com)**  
-
-  Serverless visual and JSON-defined state machine orchestrator coordinating AWS Lambda functions, ECS tasks, DynamoDB, and external HTTPS endpoints with built-in retries and error handling.
-
-
-
-- **[Upstash Workflow](https://upstash.com)**  
-
-  HTTP-based durable workflow orchestration service built for serverless and edge runtimes (Next.js, Cloudflare Workers, Vercel) supporting automatic step retries, parallel steps, and zero-cost sleeping.
-
-
-
-- **[n8n Cloud](https://n8n.io)**  
-
-  Managed workflow automation platform blending visual node-based orchestration with custom JavaScript/Python code nodes, webhook triggers, and human-in-the-loop AI agent approvals.
-
-
-
-- **[Pipedream](https://pipedream.com)**  
-
-  Serverless integration and workflow automation platform designed for developers to connect thousands of APIs with event-driven Node.js/Python steps and durable state stores.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS Step Functions](https://amazon.com)** | Serverless visual and JSON-defined state machine orchestrator coordinating AWS Lambda functions, ECS tasks, DynamoDB, and external HTTPS endpoints with built-in retries and error handling. | **$0.025 per 1,000 state transitions** (Standard); **$1.00 / 1M requests** + $0.00001667/GB-sec (Express) | **4,000 free state transitions/month** (Standard, forever); no free tier for Express | **~$2.7T+ Market Cap** (Amazon) / **~$184B ARR** (AWS) |
+| **[Cloudflare Workflows](https://cloudflare.com)** | Durable execution engine built natively on Cloudflare Workers enabling multi-step, fault-tolerant serverless workflows that automatically retry steps, persist state, and sleep for days at the global edge. | **$5/month** (Workers Paid plan base) | **100,000 requests/day**, 3,000 steps/day, 10ms CPU/invocation, 1 GB-month storage (forever) | **~$110B–$125B Market Cap** / **~$2.73B TTM Revenue** |
+| **[Temporal Cloud](https://temporal.io)** | Managed enterprise durable execution platform providing fault-tolerant workflow orchestration, multi-region high availability, cryptographic payload encryption, and SDKs in Go, TypeScript, Python, Java, .NET, and PHP. | **$0/month base** (Pay-as-you-go for actions & storage) | **$5/month in free usage credits** (~100,000 actions/month, forever); up to $150–$1,000 initial trial credits | **~$12.55B Valuation** / **$250M+ ARR** |
+| **[n8n Cloud](https://n8n.io)** | Managed workflow automation platform blending visual node-based orchestration with custom JavaScript/Python code nodes, webhook triggers, and human-in-the-loop AI agent approvals. | **$20/month** (Starter, billed annually) or **$24/month** (monthly) for 2,500 executions | **14-day free trial** with **1,000 workflow executions**, 5 concurrent executions, 180s timeout (no permanent free cloud tier) | **~$5.2B Valuation** / **$100M+ ARR** |
+| **[Inngest](https://inngest.com)** | Event-driven durable workflow and background job platform allowing developers to write reliable multi-step functions, fan-out pipelines, and concurrency controls directly inside existing serverless endpoints. | **$99/month** (Pro plan, includes 1M executions & 5M+ events) | **50,000 executions/month**, 500,000 events/month, 5 concurrent steps, 24h trace history (forever) | **~$100M–$250M Est. Valuation** ($34M raised, ~$2.5M+ ARR) |
+| **[Pipedream](https://pipedream.com)** | Serverless integration and workflow automation platform designed for developers to connect thousands of APIs with event-driven Node.js/Python steps and durable state stores. | **$99/month** (Startup, billed annually) or **$150/month** (monthly) for 10,000 credits | **750 seconds/day test runtime**, daily credit limit, dev-only (forever) | **~$100M–$250M Est. Valuation** (Acquired by Workday; $20M raised) |
+| **[Restate Cloud](https://restate.dev)** | Managed distributed durable execution platform combining stateful actors (Virtual Objects), RPC workflows, and saga compensation for low-latency serverless and microservice architectures. | **$75/month** (Starter plan, ~5M durable actions, 99.9% SLA) | **100,000 durable actions/month**, 1-day retention (forever) | **$32.3M Raised** (Series A) |
+| **[Trigger.dev](https://trigger.dev)** | Developer-first open-source and managed cloud platform for building long-running background jobs, AI agent workflows, and scheduled tasks with zero timeout limits and real-time run tracing. | **$10/month** (Hobby, includes $10 credits) or **$50/month** (Pro) | **$5/month in usage credits**, 20 prod concurrent runs, 10 schedules, 1-day log retention (forever) | **$19.5M Raised** (~$2.7M Est. ARR) |
+| **[Upstash Workflow](https://upstash.com)** | HTTP-based durable workflow orchestration service built for serverless and edge runtimes (Next.js, Cloudflare Workers, Vercel) supporting automatic step retries, parallel steps, and zero-cost sleeping. | **$1 per 100,000 steps** (Pay-as-you-go); **$180/month** (Fixed 1M/day) | **1,000 steps/day**, 50 GB/month bandwidth, 7-day max sleep, 10 concurrent steps (forever) | **$11.9M Raised** ($1M+ ARR) |
+| **[Hatchet Cloud](https://hatchet.run)** | Distributed, fault-tolerant task queue and durable workflow engine engineered for high-throughput AI workloads, DAG orchestration, rate limiting, and fairness queues. | **$30 per 1M task runs** & **$5 per 1M events** (overage beyond free tier) | **1M task runs/month**, **1M events/month**, 10 GB/day active storage, 7-day retention (forever) | **$500K Raised** (~$440K Est. ARR) |
 
 
 
