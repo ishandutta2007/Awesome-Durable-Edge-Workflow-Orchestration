@@ -1,46 +1,43 @@
-# Awesome-Durable-Edge-Workflow-Orchestration
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Durable Edge Workflow Orchestration Banner" width="100%" />
+</p>
 
-## Top Durable Edge Workflow Orchestration Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Durable-Edge-Workflow-Orchestration/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Durable-Edge-Workflow-Orchestration/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Durable-Edge-Workflow-Orchestration?style=flat-square" alt="Last Commit" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# ⚡ Awesome Durable Edge Workflow Orchestration
 
+## 🚀 Top Durable Edge Workflow Orchestration Ecosystem
 
 **Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
 *Focused on Durable Execution Engines, Stateful Serverless & Edge Workflows, Deterministic Replay, Human-in-the-Loop AI Agents & Reliable Background Queues*  
-
 **Last updated: December 2026**
-
-
 
 This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Durable Edge Workflow Orchestration**. These engines guarantee that multi-step business logic, AI agent loops, payment sagas, and webhook pipelines execute to completion across transient network failures, process crashes, cold starts, and multi-day `sleep()` timers—automatically persisting step checkpoints and replaying state deterministically without duplicate side effects.
 
+**Examples** include Cloudflare Workflows, Temporal Cloud, Inngest, Trigger.dev, Restate, Hatchet, AWS Step Functions, Upstash Workflow, n8n, and Pipedream (the category leaders).
 
-
-**Examples** include Cloudflare Workflows, Temporal Cloud, Inngest, Trigger.dev, Restate, Hatchet, AWS Step Functions, Upstash Workflow, n8n, and Pipedream (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, code-first durable execution runtimes (Temporal, Restate, DBOS, Inngest, Trigger.dev, Hatchet), lightweight Postgres/SQLite-backed state machines, and visual low-code workflow orchestrators — ideal for distributed systems engineers, backend developers, AI agent builders, and serverless architects.
-
-
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, code-first durable execution runtimes (Temporal, Restate, DBOS, Inngest, Trigger.dev, Hatchet, LangGraph), lightweight Postgres/SQLite-backed state machines, and visual low-code workflow orchestrators — ideal for distributed systems engineers, backend developers, AI agent builders, and serverless architects.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
+## 📊 Sector Overview & Market Dynamics
 
-## Table of Contents
+The global **Workflow Orchestration & Durable Execution** market—spanning serverless state machines, distributed task queues, and AI agent orchestration—is estimated at **$12B–$18B+ annually** in 2026, growing rapidly (>20% CAGR) as enterprises adopt long-running AI agents and event-driven microservices. The sector is **moderately fragmented**: hyperscalers (AWS Step Functions, Cloudflare Workflows) and category leaders (Temporal, n8n) capture significant enterprise share, while specialized developer-first platforms (Inngest, Trigger.dev, Restate, Hatchet) thrive across edge, TypeScript, and AI-native niches rather than a single winner-take-all monopoly.
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,138 +52,68 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Upstash Workflow](https://upstash.com)** | HTTP-based durable workflow orchestration service built for serverless and edge runtimes (Next.js, Cloudflare Workers, Vercel) supporting automatic step retries, parallel steps, and zero-cost sleeping. | **$1 per 100,000 steps** (Pay-as-you-go); **$180/month** (Fixed 1M/day) | **1,000 steps/day**, 50 GB/month bandwidth, 7-day max sleep, 10 concurrent steps (forever) | **$11.9M Raised** ($1M+ ARR) |
 | **[Hatchet Cloud](https://hatchet.run)** | Distributed, fault-tolerant task queue and durable workflow engine engineered for high-throughput AI workloads, DAG orchestration, rate limiting, and fairness queues. | **$30 per 1M task runs** & **$5 per 1M events** (overage beyond free tier) | **1M task runs/month**, **1M events/month**, 10 GB/day active storage, 7-day retention (forever) | **$500K Raised** (~$440K Est. ARR) |
 
+## 🔓 Open-Source GitHub Projects
 
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Fair-code workflow automation platform combining a visual node-based editor with custom JavaScript/Python code execution, 400+ integrations, and native AI agent orchestration.
 
-## Open-Source GitHub Projects
+- **[LangGraph (`langchain-ai/langgraph`)](https://github.com/langchain-ai/langgraph)** [![GitHub Stars](https://img.shields.io/github/stars/langchain-ai/langgraph?style=social&color=white)](https://github.com/langchain-ai/langgraph/stargazers)  
+  Resilient, stateful orchestration framework for building cyclical, multi-actor AI agent workflows with built-in persistence, time-travel debugging, and human-in-the-loop checkpoints.
 
-
-
-- **[Temporal (`temporalio/temporal`)](https://github.com)**  
-
-  Flagship open-source durable execution platform originally created at Uber (Cadence) powering mission-critical microservices, payment sagas, and long-running workflows via deterministic event-sourced replay.
-
-
-
-- **[Restate (`restatedev/restate`)](https://github.com)**  
-
-  Modern, single-binary open-source durable execution engine written in Rust featuring an embedded Raft/rocksdb log, stateful Virtual Objects, and low-overhead serverless SDKs.
-
-
-
-- **[Inngest (`inngest/inngest`)](https://github.com)**  
-
-  Open-source event-driven durable execution engine and local dev server enabling step-by-step checkpointing, declarative retries, throttling, and `waitForEvent` human-in-the-loop pauses.
-
-
-
-- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com)**  
-
-  Open-source background jobs and durable workflow framework offering checkpoint-and-resume execution, subtask triggering, concurrency queues, and a rich observability dashboard.
-
-
-
-- **[Hatchet (`hatchet-dev/hatchet`)](https://github.com)**  
-
-  High-performance open-source distributed task queue and workflow orchestrator written in Go and backed by PostgreSQL for DAG execution, streaming responses, and AI agent pipelines.
-
-
-
-- **[DBOS Transact (`dbos-inc/dbos-transact-py` & `dbos-transact-ts`)](https://github.com)**  
-
-  Lightweight open-source durable execution library built directly on PostgreSQL—eliminating external orchestrator servers by storing workflow checkpoints inside standard ACID database transactions.
-
-
-
-- **[Cadence (Uber)](https://github.com)**  
-
-  Battle-tested open-source distributed, scalable, durable, and highly available orchestration engine designed to execute asynchronous long-running business logic at hyperscale.
-
-
-
-- **[LittleHorse](https://github.com)**  
-
-  High-performance open-source microservice and workflow orchestration engine built on Apache Kafka and RocksDB featuring visual DAG inspection, human tasks, and multi-language SDKs.
-
-
-
-- **[Conductor (Netflix / Orkes Conductor OSS)](https://github.com)**  
-
+- **[Conductor (`conductor-oss/conductor`)](https://github.com/conductor-oss/conductor)** [![GitHub Stars](https://img.shields.io/github/stars/conductor-oss/conductor?style=social&color=white)](https://github.com/conductor-oss/conductor/stargazers)  
   Enterprise-grade open-source distributed workflow orchestration engine originally developed at Netflix for coordinating microservices, human tasks, and dynamic forks/joins.
 
-
-
-- **[Camunda Platform / Zeebe](https://github.com)**  
-
-  Cloud-native, horizontally scalable open-source workflow and decision engine (`Zeebe`) powered by BPMN/DMN standards and Raft consensus for high-throughput stateful orchestration.
-
-
-
-- **[Kestra](https://github.com)**  
-
+- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Declarative, event-driven open-source orchestration and scheduling platform using YAML workflows and a rich web UI to coordinate APIs, microservices, and data pipelines.
 
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+  Open-source, TypeScript-based no-code/low-code workflow automation platform with an extensible piece ecosystem and AI-first automation flows.
 
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+  Flagship open-source durable execution platform originally created at Uber (Cadence) powering mission-critical microservices, payment sagas, and long-running workflows via deterministic event-sourced replay.
 
-- **[Windmill](https://github.com)**  
+- **[Prefect (`PrefectHQ/prefect`)](https://github.com/PrefectHQ/prefect)** [![GitHub Stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
+  Modern Python-native workflow orchestration engine for building, observing, and recovering resilient data and AI pipelines with dynamic DAGs and caching.
 
+- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   Ultra-fast open-source developer platform and workflow engine written in Rust turning Python, TypeScript, Go, Bash, and SQL scripts into durable DAG workflows and internal apps.
 
+- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** [![GitHub Stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
+  Open-source background jobs and durable workflow framework offering checkpoint-and-resume execution, subtask triggering, concurrency queues, and a rich observability dashboard.
 
+- **[Dagster (`dagster-io/dagster`)](https://github.com/dagster-io/dagster)** [![GitHub Stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+  Cloud-native, asset-oriented orchestrator for data and ML pipelines featuring declarative dependencies, integrated lineage, and strong local testing ergonomics.
 
-- **[n8n (`n8n-io/n8n`)](https://github.com)**  
+- **[Cadence (`cadence-workflow/cadence`)](https://github.com/cadence-workflow/cadence)** [![GitHub Stars](https://img.shields.io/github/stars/cadence-workflow/cadence?style=social&color=white)](https://github.com/cadence-workflow/cadence/stargazers)  
+  Battle-tested open-source distributed, scalable, durable, and highly available orchestration engine created at Uber to execute asynchronous long-running business logic at hyperscale.
 
-  Fair-code/open-source self-hostable workflow automation tool combining 400+ integrations, webhook state persistence, and LangChain-powered AI agent workflows.
+- **[Hatchet (`hatchet-dev/hatchet`)](https://github.com/hatchet-dev/hatchet)** [![GitHub Stars](https://img.shields.io/github/stars/hatchet-dev/hatchet?style=social&color=white)](https://github.com/hatchet-dev/hatchet/stargazers)  
+  High-performance open-source distributed task queue and workflow orchestrator written in Go and backed by PostgreSQL for DAG execution, streaming responses, and AI agent pipelines.
 
+- **[Inngest (`inngest/inngest`)](https://github.com/inngest/inngest)** [![GitHub Stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
+  Open-source event-driven durable execution engine and local dev server enabling step-by-step checkpointing, declarative retries, throttling, and `waitForEvent` human-in-the-loop pauses.
 
+- **[Restate (`restatedev/restate`)](https://github.com/restatedev/restate)** [![GitHub Stars](https://img.shields.io/github/stars/restatedev/restate?style=social&color=white)](https://github.com/restatedev/restate/stargazers)  
+  Modern, single-binary open-source durable execution engine written in Rust featuring an embedded Raft/RocksDB log, stateful Virtual Objects, and low-overhead serverless SDKs.
 
-- **[Activepieces](https://github.com)**  
+- **[Camunda Platform / Zeebe (`camunda/camunda`)](https://github.com/camunda/camunda)** [![GitHub Stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
+  Cloud-native, horizontally scalable open-source workflow and decision engine (`Zeebe`) powered by BPMN/DMN standards and Raft consensus for high-throughput stateful orchestration.
 
-  Open-source, TypeScript-first no-code and developer workflow automation platform with modular pieces, webhook triggers, branching, and self-hosted Docker deployment.
+- **[DBOS Transact (`dbos-inc/dbos-transact-py`)](https://github.com/dbos-inc/dbos-transact-py)** [![GitHub Stars](https://img.shields.io/github/stars/dbos-inc/dbos-transact-py?style=social&color=white)](https://github.com/dbos-inc/dbos-transact-py/stargazers)  
+  Lightweight open-source durable execution library built directly on PostgreSQL—eliminating external orchestrator servers by storing workflow checkpoints inside standard ACID database transactions.
 
+- **[LittleHorse (`littlehorse-enterprises/littlehorse`)](https://github.com/littlehorse-enterprises/littlehorse)** [![GitHub Stars](https://img.shields.io/github/stars/littlehorse-enterprises/littlehorse?style=social&color=white)](https://github.com/littlehorse-enterprises/littlehorse/stargazers)  
+  High-performance open-source microservice and workflow orchestration engine built on Apache Kafka and RocksDB featuring visual DAG inspection, human tasks, and multi-language SDKs.
 
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Durable-Edge-Workflow-Orchestration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Durable-Edge-Workflow-Orchestration&type=date&legend=top-left)
 
-- **[BullMQ](https://github.com)**  
+## 💖 Support
 
-  Fast, rock-solid open-source Node.js message queue and parent-child flow orchestrator backed by Redis/Valkey with exponential backoff retries, rate limiting, and delayed jobs.
+Thank you for checking out **Awesome Durable Edge Workflow Orchestration**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new projects via Pull Requests
+- 📢 **Sharing** it with fellow distributed systems, serverless, and AI engineers
 
-
-
-- **[River (`riverqueue/river`)](https://github.com)**  
-
-  Modern, high-performance open-source job queue and transactional workflow engine in Go backed by PostgreSQL—allowing jobs to be enqueued atomically within application DB transactions.
-
-
-
-- **[Graphile Worker](https://github.com)**  
-
-  High-performance open-source job queue for Node.js and PostgreSQL utilizing `SKIP LOCKED` and `LISTEN/NOTIFY` for low-latency transactional background tasks.
-
-
-
-- **[Procrastinate](https://github.com)**  
-
-  Open-source Python distributed task processing and workflow library backed purely by PostgreSQL with async support, retries, locks, and cron scheduling.
-
-
-
-- **[LangGraph (LangChain)](https://github.com)**  
-
-  Popular open-source framework for building stateful, cyclic, multi-actor AI agent workflows with built-in PostgreSQL/SQLite persistence checkpointers and human-in-the-loop interrupts.
-
-
-
-- **[Dapr Workflows](https://github.com)**  
-
-  CNCF graduated distributed application runtime providing built-in durable workflow authoring (`Dapr Workflow`) alongside state management, pub/sub, and mTLS service invocation.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Golem Cloud (`golemcloud/golem`)](https://github.com)** — Open-source durable computing platform built on WebAssembly that persists worker memory and execution state automatically across crashes.
-
-- **[Absurd / Oban (`oban-bg/oban`)](https://github.com)** — Battle-tested open-source background job and multi-step workflow engine for Elixir backed by PostgreSQL with transactional guarantees.
-
-- **[Celery](https://github.com)** — Classic open-source distributed task queue for Python supporting Canvas workflows (chains, groups, chords) over Redis or RabbitMQ.
+☕ **Buy me a coffee / Sponsor:** [GitHub Sponsors — @ishandutta2007](https://github.com/sponsors/ishandutta2007)
