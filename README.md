@@ -54,55 +54,55 @@ The global **Workflow Orchestration & Durable Execution** market—spanning serv
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code workflow automation platform combining a visual node-based editor with custom JavaScript/Python code execution, 400+ integrations, and native AI agent orchestration.
 
-- **[LangGraph (`langchain-ai/langgraph`)](https://github.com/langchain-ai/langgraph)** [![GitHub Stars](https://img.shields.io/github/stars/langchain-ai/langgraph?style=social&color=white)](https://github.com/langchain-ai/langgraph/stargazers)  
+- **[LangGraph (`langchain-ai/langgraph`)](https://github.com/langchain-ai/langgraph)** [![GitHub_Stars](https://img.shields.io/github/stars/langchain-ai/langgraph?style=social&color=white)](https://github.com/langchain-ai/langgraph/stargazers)  
   Resilient, stateful orchestration framework for building cyclical, multi-actor AI agent workflows with built-in persistence, time-travel debugging, and human-in-the-loop checkpoints.
 
-- **[Conductor (`conductor-oss/conductor`)](https://github.com/conductor-oss/conductor)** [![GitHub Stars](https://img.shields.io/github/stars/conductor-oss/conductor?style=social&color=white)](https://github.com/conductor-oss/conductor/stargazers)  
+- **[Conductor (`conductor-oss/conductor`)](https://github.com/conductor-oss/conductor)** [![GitHub_Stars](https://img.shields.io/github/stars/conductor-oss/conductor?style=social&color=white)](https://github.com/conductor-oss/conductor/stargazers)  
   Enterprise-grade open-source distributed workflow orchestration engine originally developed at Netflix for coordinating microservices, human tasks, and dynamic forks/joins.
 
-- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub_Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Declarative, event-driven open-source orchestration and scheduling platform using YAML workflows and a rich web UI to coordinate APIs, microservices, and data pipelines.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   Open-source, TypeScript-based no-code/low-code workflow automation platform with an extensible piece ecosystem and AI-first automation flows.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   Flagship open-source durable execution platform originally created at Uber (Cadence) powering mission-critical microservices, payment sagas, and long-running workflows via deterministic event-sourced replay.
 
-- **[Prefect (`PrefectHQ/prefect`)](https://github.com/PrefectHQ/prefect)** [![GitHub Stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
+- **[Prefect (`PrefectHQ/prefect`)](https://github.com/PrefectHQ/prefect)** [![GitHub_Stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
   Modern Python-native workflow orchestration engine for building, observing, and recovering resilient data and AI pipelines with dynamic DAGs and caching.
 
-- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   Ultra-fast open-source developer platform and workflow engine written in Rust turning Python, TypeScript, Go, Bash, and SQL scripts into durable DAG workflows and internal apps.
 
-- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** [![GitHub Stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
+- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** [![GitHub_Stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
   Open-source background jobs and durable workflow framework offering checkpoint-and-resume execution, subtask triggering, concurrency queues, and a rich observability dashboard.
 
-- **[Dagster (`dagster-io/dagster`)](https://github.com/dagster-io/dagster)** [![GitHub Stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+- **[Dagster (`dagster-io/dagster`)](https://github.com/dagster-io/dagster)** [![GitHub_Stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
   Cloud-native, asset-oriented orchestrator for data and ML pipelines featuring declarative dependencies, integrated lineage, and strong local testing ergonomics.
 
-- **[Cadence (`cadence-workflow/cadence`)](https://github.com/cadence-workflow/cadence)** [![GitHub Stars](https://img.shields.io/github/stars/cadence-workflow/cadence?style=social&color=white)](https://github.com/cadence-workflow/cadence/stargazers)  
+- **[Cadence (`cadence-workflow/cadence`)](https://github.com/cadence-workflow/cadence)** [![GitHub_Stars](https://img.shields.io/github/stars/cadence-workflow/cadence?style=social&color=white)](https://github.com/cadence-workflow/cadence/stargazers)  
   Battle-tested open-source distributed, scalable, durable, and highly available orchestration engine created at Uber to execute asynchronous long-running business logic at hyperscale.
 
-- **[Hatchet (`hatchet-dev/hatchet`)](https://github.com/hatchet-dev/hatchet)** [![GitHub Stars](https://img.shields.io/github/stars/hatchet-dev/hatchet?style=social&color=white)](https://github.com/hatchet-dev/hatchet/stargazers)  
+- **[Hatchet (`hatchet-dev/hatchet`)](https://github.com/hatchet-dev/hatchet)** [![GitHub_Stars](https://img.shields.io/github/stars/hatchet-dev/hatchet?style=social&color=white)](https://github.com/hatchet-dev/hatchet/stargazers)  
   High-performance open-source distributed task queue and workflow orchestrator written in Go and backed by PostgreSQL for DAG execution, streaming responses, and AI agent pipelines.
 
-- **[Inngest (`inngest/inngest`)](https://github.com/inngest/inngest)** [![GitHub Stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
+- **[Inngest (`inngest/inngest`)](https://github.com/inngest/inngest)** [![GitHub_Stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
   Open-source event-driven durable execution engine and local dev server enabling step-by-step checkpointing, declarative retries, throttling, and `waitForEvent` human-in-the-loop pauses.
 
-- **[Restate (`restatedev/restate`)](https://github.com/restatedev/restate)** [![GitHub Stars](https://img.shields.io/github/stars/restatedev/restate?style=social&color=white)](https://github.com/restatedev/restate/stargazers)  
+- **[Restate (`restatedev/restate`)](https://github.com/restatedev/restate)** [![GitHub_Stars](https://img.shields.io/github/stars/restatedev/restate?style=social&color=white)](https://github.com/restatedev/restate/stargazers)  
   Modern, single-binary open-source durable execution engine written in Rust featuring an embedded Raft/RocksDB log, stateful Virtual Objects, and low-overhead serverless SDKs.
 
-- **[Camunda Platform / Zeebe (`camunda/camunda`)](https://github.com/camunda/camunda)** [![GitHub Stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
+- **[Camunda Platform / Zeebe (`camunda/camunda`)](https://github.com/camunda/camunda)** [![GitHub_Stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
   Cloud-native, horizontally scalable open-source workflow and decision engine (`Zeebe`) powered by BPMN/DMN standards and Raft consensus for high-throughput stateful orchestration.
 
-- **[DBOS Transact (`dbos-inc/dbos-transact-py`)](https://github.com/dbos-inc/dbos-transact-py)** [![GitHub Stars](https://img.shields.io/github/stars/dbos-inc/dbos-transact-py?style=social&color=white)](https://github.com/dbos-inc/dbos-transact-py/stargazers)  
+- **[DBOS Transact (`dbos-inc/dbos-transact-py`)](https://github.com/dbos-inc/dbos-transact-py)** [![GitHub_Stars](https://img.shields.io/github/stars/dbos-inc/dbos-transact-py?style=social&color=white)](https://github.com/dbos-inc/dbos-transact-py/stargazers)  
   Lightweight open-source durable execution library built directly on PostgreSQL—eliminating external orchestrator servers by storing workflow checkpoints inside standard ACID database transactions.
 
-- **[LittleHorse (`littlehorse-enterprises/littlehorse`)](https://github.com/littlehorse-enterprises/littlehorse)** [![GitHub Stars](https://img.shields.io/github/stars/littlehorse-enterprises/littlehorse?style=social&color=white)](https://github.com/littlehorse-enterprises/littlehorse/stargazers)  
+- **[LittleHorse (`littlehorse-enterprises/littlehorse`)](https://github.com/littlehorse-enterprises/littlehorse)** [![GitHub_Stars](https://img.shields.io/github/stars/littlehorse-enterprises/littlehorse?style=social&color=white)](https://github.com/littlehorse-enterprises/littlehorse/stargazers)  
   High-performance open-source microservice and workflow orchestration engine built on Apache Kafka and RocksDB featuring visual DAG inspection, human tasks, and multi-language SDKs.
 
 ## ⭐ Star History
